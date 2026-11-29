@@ -1,0 +1,5 @@
+account_id,period,currency,transaction_count,total_amount
+ACC-101,2026-11,USD,3,250.00
+ACC-102,2026-11,USD,2,600.00
+ACC-103,2026-11,USD,3,385.00
+ACC-104,2026-11,USD,2,500.00

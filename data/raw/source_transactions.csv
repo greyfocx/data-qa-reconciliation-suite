@@ -1,0 +1,13 @@
+transaction_id,transaction_date,account_id,category,currency,amount
+TX-1001,2026-11-01,ACC-101,Cloud Infrastructure,USD,120.50
+TX-1002,2026-11-02,ACC-101,Cloud Infrastructure,USD,79.50
+TX-1003,2026-11-03,ACC-101,Software Licenses,USD,50.00
+TX-1004,2026-11-03,ACC-102,Payment Processing,USD,450.00
+TX-1005,2026-11-04,ACC-102,Payment Processing,USD,150.00
+TX-1006,2026-11-05,ACC-103,Vendor Payouts,USD,89.99
+TX-1007,2026-11-06,ACC-103,Vendor Payouts,USD,110.01
+TX-1008,2026-11-07,ACC-103,Vendor Payouts,USD,200.00
+TX-1009,2026-11-08,ACC-104,Subscription Revenue,USD,325.75
+TX-1010,2026-11-09,ACC-104,Subscription Revenue,USD,174.25
+TX-1011,2026-11-10,ACC-105,Merchant Fees,USD,95.00
+TX-1012,2026-11-11,ACC-105,Merchant Fees,USD,55.00
