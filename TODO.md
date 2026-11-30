@@ -7,11 +7,11 @@
 ## Week 1 (Dec 1–6): Repository Setup and Baseline Script
 *Schedule note: Keep Dec 1–3 limited to setup tasks due to evening Spanish A2 classes.*
 
-- [ ] Initialize Git repository (`data-qa-reconciliation-suite`) under `greyfocx` and add `.gitignore` (exclude `.venv/` and `__pycache__/`).
+- [x] Initialize Git repository (`data-qa-reconciliation-suite`) under `greyfocx` and add `.gitignore` (exclude `.venv/` and `__pycache__/`).
 - [x] Create project folders (`data/raw/`, `data/output/`, `src/`, `tests/`) and install `pandas` and `pytest` inside `.venv`.
 - [x] Generate synthetic source and target CSV datasets containing intentional row-count and total-amount mismatches.
 - [x] Write `src/reconcile.py` to load both datasets and verify row counts and column sums.
-- [ ] **Sunday Gate (Dec 6):** Push baseline script and sample data to GitHub.
+- [x] **Sunday Gate (Dec 6):** Push baseline script and sample data to GitHub.
 
 ## Week 2 (Dec 7–13): Core Reconciliation Rules
 - [ ] Add primary-key join checks to flag missing, duplicate, and orphaned records.
