@@ -14,3 +14,16 @@ data/output/*.csv
 .idea/
 .DS_Store
 Thumbs.db
+
+# Block environment variables, credentials, and private keys
+.env
+*.env
+*.pem
+*.key
+secrets.*
+
+# Block unapproved local data files outside your synthetic test inputs
+*.xlsx
+*.xls
+*.db
+*.sqlite
